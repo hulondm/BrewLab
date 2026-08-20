@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="SqlDialectMappings">
+    <file url="file://$PROJECT_DIR$/brewlab/sql-scripts/01_create_db.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/brewlab/sql-scripts/02_create_yeast_table.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/brewlab/sql-scripts/03_create_hop_table.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/brewlab/sql-scripts/04_create_fermentable_table.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/brewlab/sql-scripts/05_create_misc_table.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/brewlab/sql-scripts/06_create_style_table.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/brewlab/sql-scripts/07_create_user_table.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/brewlab/sql-scripts/08_create_recipe_table.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/brewlab/sql-scripts/09_create_recipe_misc_table.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/brewlab/sql-scripts/10_create_recipe_yeast_table.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/brewlab/sql-scripts/11_create_recipe_hop_table.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/brewlab/sql-scripts/12_create_recipe_fermentable_table.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/brewlab/sql-scripts/13_create_fermentation_step_table.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/brewlab/sql-scripts/14_create_mash_step_table.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/brewlab/sql-scripts/15_create_review_table.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/brewlab/sql-scripts/16_create_favorite_table.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/brewlab/sql-scripts/17_create_authorities_table.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/brewlab/sql-scripts/brewlabdb_schema.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/brewlab/sql-scripts/create_brewlab_user.sql" dialect="GenericSQL" />
+  </component>
+</project>
