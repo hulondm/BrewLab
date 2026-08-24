@@ -7,6 +7,6 @@ CREATE TABLE `fermentable` (
     `category` varchar(45) DEFAULT NULL,
     `type` varchar(45) DEFAULT NULL,
     `lovibond` int DEFAULT NULL,
-    `ppg` int DEFAULT NULL,
+    `ppg` double DEFAULT NULL,
     PRIMARY KEY (`fermentable_id`)
 );
